@@ -184,6 +184,6 @@ int main() {
         double curr_y = spline_interpolate(&spline, curr_x);
         printf(" %.4f   %.6f\n", curr_x, curr_y);
     }
-    
+    return 0;
     return 0;
 }
