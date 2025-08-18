@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "分步编译并链接",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "del /Q main.exe & gcc -c main.c -o main.o -Wall -g && gcc -c multiply.c -o multiply.o -Wall -g && gcc main.o multiply.o -o main"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "先生成 .o 文件，再链接成可执行文件"
+        }
+    ]
+}
